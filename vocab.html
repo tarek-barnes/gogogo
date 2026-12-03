@@ -211,7 +211,7 @@ h1 {
     
     - term: 跳ね
       reading: ハネ
-      meaning: to reach around
+      meaning: to reach around, to bend
       explanation: referred to as hane in english
 
     - term: 二段バネ
@@ -233,8 +233,13 @@ h1 {
 
     - term: 下がり
       reading: サガリ
-      meaning: similar to 伸び, but away from center
+      meaning: descent; similar to 伸び, but away from center
       explanation: 下がる（さがる）= to fall, drop, sink
+
+    - term: 並び
+      reading: ナラビ
+      meaning: subset of 伸び, s.t. no stones are touching others
+      explanation: e.g. solidifying おげいま to secure corner territory
 
     - term: ヒラキ
       reading:
@@ -313,6 +318,7 @@ h1 {
     - term: 見合い
       reading: みあい
       meaning: two strategically equivalent points
+      example: AとBが見合い。
 
     # ───────────────────────── global ─────────────────────────
     - term: 方向
@@ -421,9 +427,19 @@ h1 {
       reading: キリチガイ
       meaning: cross-cut
 
+    - term: デ
+      reading: で
+      meaning: push through
+      explanation: AKA ツキダシ, usually the first half of push cut
+
     - term: 出切り
       reading: でぎり
       meaning: push cut
+
+    - term: ツキヌキ
+      reading:
+      meaning: a second push through causing "split shape"
+      explanation: lit. penetrate through
 
     - term: 割込み
       reading: ワリコミ
@@ -442,10 +458,30 @@ h1 {
       reading: ウッテガエシ
       meaning: snapback
 
+    - term: コスミツケ
+      reading: 
+      meaning: kick
+      explanation: a diagonal ツケ
+
     - term: ツキアタリ
       reading: 
       meaning: bump
-      explanation: ぶつかり / ブツカリ ok too (informal), from ぶつかる = to bump, collide
+      explanation: AKA ブツカリ (informal), from ぶつかる = to bump, collide
+
+    - term: 突っ張り
+      reading: ツッパリ
+      meaning: type of ブツカリ that separates opponent stones
+      explanation: very niche
+
+    - term: 立ち
+      reading: タチ
+      meaning: to stand up
+      explanation: common response to コスミツケ & ツキアタリ
+
+    - term: 差し込み
+      reading: さしこみ
+      meaning: thrust; lit. insertion
+      explanation: type of 伸び that pushes into opponent stones, often for 味
 
     - term: カタツキ
       reading: 
@@ -474,6 +510,11 @@ h1 {
     - term: 様子見
       reading: よすみ
       meaning: probe
+
+    - term: 押し潰し
+      reading: おしつぶし
+      meaning: crush
+      explanation: opponent can't connect bc suicide, aka "bloated cow" in chinese
 
     # ───────────────────────── complex ─────────────────────────
     - term: もたれ
@@ -505,6 +546,11 @@ h1 {
       meaning: serial atari, connect and die due to ダメ詰まり
       explanation: "colloquial alternatives: トントン & バタバタ"
 
+    - term: こっち連続で攻撃して
+      reading: こっちれんぞくでこうげきして
+      meaning: to keep attacking on one side
+
+
 - section: 解説 (かいせつ) Commentary
   # descriptive -> evaluative -> procedural
   # descriptive - what a move does, function or effect only
@@ -529,6 +575,10 @@ h1 {
     - term: 反発
       reading: はんぱつ
       meaning: to resist, fight back
+
+    - term: 攻撃
+      reading: こうげき
+      meaning: an attack, the offensive
 
     - term: 攻めたい
       reading: せめたい
@@ -572,9 +622,24 @@ h1 {
       meaning: blunder, often careless
       explanation: very casual, type of 悪手
 
+    - term: 裂かれ形
+      reading: さかれがたち
+      meaning: split shape, when stones are cleanly separated
+      explanation: e.g. split knight's move
+
     - term: 持ち込み
       reading: モチコミ
       meaning: tactical failure with no compensation
+      explanation: e.g. throw-in that can be ignored
+
+    - term: 石の流れ
+      reading: いしのながれ
+      meaning: flow of stones
+      explanation: from hikaru no go
+
+    - term: 連続
+      reading: れんぞく
+      meaning: continuous
 
     - term: 響く
       reading: ひびく
@@ -588,6 +653,11 @@ h1 {
       reading: じかんつなぎ
       meaning: timesuji
       explanation: sente move to buy time for reading
+
+    - term: 振り替わり
+      reading: フリカワリ
+      meaning: exchanging potential territories
+      explanation: usually ignoring a sente-ish move to prioritize development elsewhere
 
     # ───────────────────────── evaluative ─────────────────────────
     - term: 我慢して
@@ -615,16 +685,22 @@ h1 {
       reading:
       meaning: impatient, hasty
 
+    - term: 怪しい
+      reading: あやしい
+      meaning: dubious, suspicious
+
     - term: 悔し
       reading: くやし
       meaning: frustrating
+
+    - term: 困る
+      reading: こまる
+      meaning: to be in trouble
 
     - term: いやいや、そんな悟ってる場合でもない?
       reading: いやいや、そんなさとってるばあいでもない?
       meaning: no no, it's not time to accept defeat
       explanation: 悟ってる implies mental resignation, lit. enlightened
-
-
 
     - term: 悩ましいタイミングで
       reading: なやましいタイミングで
@@ -657,6 +733,11 @@ h1 {
     - term: とりあえずもうダめ詰めて
       reading: とりあえずもうダめつめて
       meaning: it's hopeless now
+
+    - term: 損する
+      reading: そんする
+      meaning: to suffer a loss, to miss out on something
+      example: すごい損してる。（すごいそんしてる。）
 
     - term: 悩みますね
       reading: なやみますね
@@ -737,7 +818,7 @@ h1 {
 
     - term: 利かし, 効かし
       reading: きかし
-      meaning: sente move with whole board benefit
+      meaning: sente move with whole board benefit, good exchange
       explanation: often treated lightly, complement to 味消し
 
     # ───────────────────────── procedural ─────────────────────────
@@ -745,9 +826,33 @@ h1 {
       reading: たいせんかいし
       meaning: game start
 
+    - term: 序盤
+      reading: じょばん
+      meaning: first moves of a game
+      explanation: 布石 is a subset of 序盤
+
+    - term: 手止まり
+      reading: てどまり
+      meaning: lit. end of moves; the last move
+      explanation: usually refers to point-value category, e.g. "last 5pt endgame"
+
+    - term: 布石
+      reading: ふせき
+      meaning: opening
+      explanation: usually involves fuseki
+
+    - term: 中盤
+      reading: ちゅうばん
+      meaning: middle game
+
+    - term: ヨセ
+      reading: よせ
+      meaning: endgame
+
     - term: 互先
       reading: たがいせん
       meaning: even game
+      explanation: i.e. no handicap
 
     - term: 目算
       reading: もくさん
@@ -760,6 +865,7 @@ h1 {
 - section: 形 (かたち) Shapes
   # basic -> efficiency -> subtle
 
+  # ───────────────────────── basic ─────────────────────────
   entries:
     - term: 猫の顔
       reading: ねこのかお
@@ -787,14 +893,25 @@ h1 {
       reading: あきさんかく
       meaning: empty triangle
 
+  # ───────────────────────── efficiency ─────────────────────────
     - term: 急所
       reading: きゅうしょ
       meaning: vital point
 
+    - term: 万年コウ
+      reading: まんねんこう
+      meaning: ten thousand year ko
+
+  # ───────────────────────── subtle ─────────────────────────
     - term: 尻尾
       reading: しっぽ
       meaning: tail
       explanation: part of a group to be sacrificed so the head can live
+
+    - term: 凹み
+      reading: ヘコミ
+      meaning: to sink, an indentation
+      explanation: an offset stone, often an eye-making tesuji, obvious when seen
 
 - section: 布石 (ふせき) Opening Theory
   # fixed -> variations -> stylistic
@@ -908,6 +1025,17 @@ h1 {
     - term: 引き
       reading: ヒキ
       meaning: pull back, draw back
+
+    - term: 外す
+      reading: はずす
+      meaning: drop back
+      explanation: like 引き but lighter, e.g. instead of block with ハネ, play looser けいま
+
+    - term: 緩める
+      reading: ゆるめる
+      meaning: defending one side of a "split shape", implicitly sacrificing the other 
+      explanation: lit. loosening, relaxed
+
 </script>
 
 <div id="vocab"></div>

@@ -31,12 +31,28 @@ import time
 # ueno asami - top tier woman player (not in weatheria?)
 # kim eunji - top tier woman player, too new for weatheria
 
+# 1	Ma Xiaochun	Lightness and flexibility
+# 2	Hane Naoki	Thickness and strategic patience
+# 3	Kato Masao	Effective attacking
+# 4	Seo Bongsoo	Practical fighting
+# 5	Ueno Asami	Modern aggressive play
+# 6	Chen Zude	Fuseki and opening strategy
+# 7	Mimura Tomoyasu	Attacking from thickness
+# 8	Liu Xiaoguang	Direct fighting
+# 9	O Rissei	Territorial efficiency
+# 10	Takao Shinji	Balanced positional play
+
 # env vars
 DESTINATION_DIR = "/Users/tarek/github/gogogo/destination"
 DOWNLOAD_DIR = "/Users/tarek/Downloads"
 MAX_MOVES_IN_A_GAME = 400
 SKIP_FIRST_N_GAMES = 0  # NOTE: use the counting number corresponding to the last successfully downloaded game
-URL_TO_SCRAPE = "https://ps.waltheri.net/database/player/Honinbo%20Dosaku/"
+# URL_TO_SCRAPE = "https://ps.waltheri.net/database/player/Honinbo%20Dosaku/"
+
+URL_TO_SCRAPE = "https://ps.waltheri.net/database/player/Ma%20Xiaochun/"
+
+
+# URL_TO_SCRAPE = "https://ps.waltheri.net/database/player/Ma%20Xiaochun/"
 
 def start_driver(verbose: bool = False) -> webdriver.Chrome:
     return webdriver.Chrome()

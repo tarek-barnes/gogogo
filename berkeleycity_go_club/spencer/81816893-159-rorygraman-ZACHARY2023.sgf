@@ -1,0 +1,20 @@
+(;FF[4]CA[UTF-8]GM[1]DT[2025-12-03]PC[OGS: https://online-go.com/game/81816893]GN[NAGF Online League Match]PB[ZACHARY2023]PW[rorygraman]BR[17k]WR[16k]TM[2700]OT[3x30 byo-yomi]RE[B+R]SZ[19]KM[7.5]RU[AGA]C[Move 21 - staying connected pt. 1
+Move 40 - atari pt. 1
+Move 51 - identify the mistake
+Move 60 - atari pt. 2
+Move 96 - staying connected pt. 2
+Move 101 - evaluate the board
+Move 132 - kill the baby dragon
+Move 140 - connect and die
+
+rorygraman: hey there, have a great game!]AP[Sabaki:0.51.1];B[pd]C[rorygraman: hey there, have a great game!
+];W[pp]C[ZACHARY2023: Hi.
+ZACHARY2023: Have fun.
+];B[dd];W[dp];B[qq];W[qp];B[pq];W[oq];B[or];W[nq];B[nr];W[mq];B[mr];W[rq];B[rr];W[rp];B[lq];W[mo];B[lp];W[kr];B[mp]C[If White cuts at A, that would separate Black into 2 groups. What could Black do to fight back and stay connected?]LB[lq:1][lr:A][mr:2];W[op];B[lr];W[jq];B[cq];W[dq];B[cp];W[co];B[bo];W[cn];B[bn];W[cm];B[bm];W[bl];B[cl];W[bk];B[dl];W[em];B[dm];W[dn]C[Black can play a move to atari White. Where is it?];B[en];W[do];B[fo];W[eo];B[fn];W[fp];B[gp];W[el];B[dk];W[gl];B[fq]LB[ep:A]C[Why would White A be a big mistake?];W[eq];B[gq];W[go];B[gn];W[ho];B[ep];W[hn];B[fp];W[dj]C[Black can play a move to atari White. Where is it?];B[er];W[ck];B[dr];W[cf];B[ce];W[be];B[bd];W[de];B[cd];W[bf];B[df];W[dg];B[ef];W[eg];B[ff];W[fg];B[di];W[ci];B[ej];W[dh];B[cj];W[bj];B[dj];W[bh];B[hm];W[hl];B[im];W[in];B[jm];W[jn];B[kn];W[ko];B[lo];W[km];B[ln];W[gm]C[White has just cut Black, and now Black has 3 groups in the local area. What can Black do to fight back and stay connected?]LB[gn:3][im:2][kn:1];B[kl];W[lm];B[mm];W[qf];B[ll]C[Now that Black has captured 2 stones, Black's position is very stable.
+
+Evaluate the board in terms of White's groups. Which are strong, weak? Where should White think about playing next?];W[gi];B[qe];W[nc];B[oc];W[jc];B[pf];W[qg];B[nd];W[mc];B[pm];W[qm];B[ql];W[rm];B[pl];W[pn];B[rl];W[rn];B[qo];W[po];B[nm];W[no];B[kp];W[jp];B[iq];W[ir];B[hr];W[ip];B[hq];W[js];B[kq];W[hp]C[Black can kill Group A. Where should Black play?
+
+How many points is killing this baby dragon worth?]LB[jp:A];B[gj];W[jo];B[hj];W[gc];B[fc];W[fd];B[ec];W[ee]LB[ef:A]C[Black's Group A only has 2 liberties. But, Black has a nice move that would allow Black to save Group A. Where should Black play?];B[fe];W[ge];B[ed];W[gf];B[gd];W[hc];B[hd];W[he];B[ic];W[id];B[fd];W[ib];B[ie];W[je];B[if];W[ig];B[gg];W[hg];B[hf]C[rorygraman: gg
+ZACHARY2023: GG
+ZACHARY2023: [object Object\]
+])
