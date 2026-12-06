@@ -6,8 +6,86 @@
 ### Round 5
 
 ### Round 4
+Shawn Ray (4D) - https://www.youtube.com/watch?v=yM2jeBypcAU
+Terri Schurter 11k Lin Chen 11k - https://online-go.com/game/92189092
+Paul Schiffin 13k Wild Yam 13k - https://online-go.com/online-league/league-game/14284
+Patrick Rogers 12k Melissa Mantz 14k - https://online-go.com/game/92074642
+
+Shawn Ray (4D) - https://www.youtube.com/watch?v=r6eoeUoMVjo
+Wayne Chapeskie 15k Elizabeth H Small 15k - https://online-go.com/online-league/league-game/14238
+Vaughn Hannon 15k Joe Chan 18k - https://online-go.com/game/92130518
+Jin Tao 20k Jonathan Iboa 19k - https://online-go.com/game/92189259
+
+Yilun Yang (7P) - https://www.youtube.com/watch?v=gTRMiIlTW5k
+Mani Sanford 3d Riannie Duan 3d - https://online-go.com/game/92072208 
+Dawei Zhang 3d Jonathan Buss 3d - https://online-go.com/game/92188121
+Dakota Montague 1d Brandon Williams 1k - https://online-go.com/game/92091073
+
+Dwyrin (5D) - https://www.youtube.com/watch?v=ykEK7LKP_ek
+Laura Wu 5k Frederic Mellinand 5k - https://online-go.com/game/92098716
+Dave Marvit 6k Monsoon Shrestha 6k - https://online-go.com/game/92190002
+Brian McKeithan 6k Jonathan Moody 7k - https://online-go.com/game/92190042
+
+Michael Chen (1P) - https://www.youtube.com/watch?v=eY1MB_kSpGs
+Michael Sherman 1d Enzo Aozono-Araldi 2d - https://online-go.com/game/92190023
+Matthew Baker 1k Gabe Schwartz 1k - https://online-go.com/game/92044455
+Johnny Chen 4k Parker Johnson 3k - https://online-go.com/game/92073361
+
+Soren Jaffe (6D) - https://www.youtube.com/watch?v=YtYoZinzrpA
+Bob Crites 5k George Chan 4k - https://online-go.com/game/91985562
+Benjamin Parrott 6k David Rodriguez 6k - https://online-go.com/game/92189128
+Josh Peyton 6k Chloe Hazzard 10k - https://online-go.com/game/92189565
+
+Soren Jaffe (6D) - https://www.youtube.com/watch?v=Co5enzXbSTg
+Peter Standard 8k Paul Salaets 9k - https://online-go.com/game/92190033
+Marty Magid 12k Ken Deugau 12k - https://online-go.com/game/92155378
+Patrick Rogers 12k Rahul Singh 14k - https://online-go.com/game/92189420
+
+BenKyo Baduk (5D) - https://www.youtube.com/watch?v=0TYStXSvO0c
+Jonathan Green 4k Seung Hyo Han 4k - https://online-go.com/game/91985564
+Maria Aozono-Araldi 7k Hanson Yuan 7k - https://online-go.com/game/92190050
+Mark Fraser 8k Paul Howard 7k - https://online-go.com/game/92159037
+
+Alexander Qi (3P) - https://www.youtube.com/watch?v=DCZrkJJgLbw
+Brian Ye 1d Tarek Barnes 1k - https://online-go.com/game/92075342
+Caleb Vickers 2k Evan Rowland 2k - https://online-go.com/online-league/league-game/14190
+John Cuturic 2k Sam Chen 2k - https://online-go.com/game/92189151 
 
 ### Round 3
+Shawn Ray (4D) - https://www.youtube.com/watch?v=x-bKaUDT_1U
+Evonne Yuan 27k William Richmond 30k - https://online-go.com/online-league/league-game/14249
+Clarence Eley III 25k Kyle Merriam 25k - https://online-go.com/game/91985536
+Evonne Yuan 27k Jeremiah Cortez 25k - https://online-go.com/game/91780814
+
+Yilun Yang (7P) - https://www.youtube.com/watch?v=0t-vTCXmqao
+Alex Fan-Cui 3d Crane Kuo 4d - https://online-go.com/online-league/league-game/14298
+Frank Luo 1d Dakota Montague 1d - https://online-go.com/game/91926580
+Gabe Schwartz 1k Evan Rowland 2k - https://online-go.com/online-league/league-game/14118
+
+Dwyrin (5D) - https://www.youtube.com/watch?v=4EfZfoNVsGY
+Jonathan Moody 7k Hanson Yuan 7k - https://online-go.com/game/91985601
+Steven Bertrand 9k Peter Standard 8k - https://online-go.com/game/91715668
+Natalie Foust 14k Paul Schiffin 13k - https://online-go.com/game/91953987
+
+Michael Chen (1P) - https://www.youtube.com/watch?v=logKMwyxGEs
+Steve Stringfellow 2d Anh Nguyen 3d - https://online-go.com/game/91924916
+Igor Pikovets 4k Bob Zhao 3k - https://online-go.com/game/91985610
+Frederic Mellinand 5k Bob Crites 5k - https://online-go.com/game/91952812
+
+Soren Jaffe (6D) - https://www.youtube.com/watch?v=cg7s95pQMaY
+Benjamin Parrott 6k Gabriel Barbeau-Hénault 8k - https://online-go.com/game/91984546
+Vivienne Blandy 8k Zaher A Nazif 8k - https://online-go.com/online-league/league-game/14305
+Chue L Vang 15k Marty Magid 12k - https://online-go.com/game/91984436
+
+BenKyo Baduk (5D) - https://www.youtube.com/watch?v=LuOWLuz_UZY
+Fei Li 5k Dave Marvit 6k - https://online-go.com/game/91954120
+Anna Vital 10k Kyle Flashman 11k - https://online-go.com/game/91891437
+Terri Schurter 11k Yasser Ibrahim 11k - https://online-go.com/game/91985599
+
+Alexander Qi (3P) - https://www.youtube.com/watch?v=5t3NzGBchzM
+Hugo Jacob 1d Joshua Guarino 2d - https://online-go.com/game/91777877
+John Cuturic 2k milan mladenovic 2k - https://online-go.com/game/91659710
+eric osman 3k Johnny Chen 4k - https://online-go.com/game/91781286 
 
 ### Round 2
 Shawn Ray (4D) - https://www.youtube.com/watch?v=e9M8ezf96kE
