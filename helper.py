@@ -858,8 +858,10 @@ def is_multiple_pieces_of_info(move: str) -> bool:
 
 
 def is_sgf_file_formatted_in_the_expected_way(sgf_file_path: str) -> bool:
-    game = get_game_record(sgf_file_path)
-    return game[0] == '('
+    # game = get_game_record(sgf_file_path)
+    # return game[0] == '('
+    (metadata, moves) = get_game(sgf_file_path)
+    return moves
 
 
 def is_single_and_valid_move(move: str) -> bool:

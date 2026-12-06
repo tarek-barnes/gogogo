@@ -35,24 +35,31 @@ import time
 # 2	Hane Naoki	Thickness and strategic patience
 # 3	Kato Masao	Effective attacking
 # 4	Seo Bongsoo	Practical fighting
-# 5	Ueno Asami	Modern aggressive play
 # 6	Chen Zude	Fuseki and opening strategy
 # 7	Mimura Tomoyasu	Attacking from thickness
 # 8	Liu Xiaoguang	Direct fighting
 # 9	O Rissei	Territorial efficiency
 # 10	Takao Shinji	Balanced positional play
 
+# 2	Park Yeonghun	Positional judgment and endgame
+# 3	Mok Jin-seok	Unconventional play
+# 4	Xie Yimin	Resilience and fighting
+# 5	Lian Xiao	Complicated tactical battles
+# 6	Kim In	Korean historical development
+# 7	Cho Namchul	Korean professional history
+# 8	Zhou Junxun	Taiwanese professional perspective
+
 # env vars
 DESTINATION_DIR = "/Users/tarek/github/gogogo/destination"
 DOWNLOAD_DIR = "/Users/tarek/Downloads"
 MAX_MOVES_IN_A_GAME = 400
-SKIP_FIRST_N_GAMES = 0  # NOTE: use the counting number corresponding to the last successfully downloaded game
-# URL_TO_SCRAPE = "https://ps.waltheri.net/database/player/Honinbo%20Dosaku/"
+SKIP_FIRST_N_GAMES = 22  # NOTE: use the counting number corresponding to the last successfully downloaded game
 
-URL_TO_SCRAPE = "https://ps.waltheri.net/database/player/Ma%20Xiaochun/"
+# URL_TO_SCRAPE = "https://ps.waltheri.net/database/player/Cho%20Nam-ch'eol/"
+URL_TO_SCRAPE = "https://ps.waltheri.net/database/player/Mao%20Ruilong/"
 
 
-# URL_TO_SCRAPE = "https://ps.waltheri.net/database/player/Ma%20Xiaochun/"
+
 
 def start_driver(verbose: bool = False) -> webdriver.Chrome:
     return webdriver.Chrome()
